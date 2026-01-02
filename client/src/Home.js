@@ -8,7 +8,7 @@ function Home() {
 
   async function getData(){
 
-    const response=await axios.get("http://localhost:5000/products")
+    const response=await axios.get("https://github.com/chhatrasingh74-droid/chhatra.git")
     setData(response);
     console.log(response.data);
   }
